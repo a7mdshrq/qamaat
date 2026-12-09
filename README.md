@@ -12,10 +12,10 @@
 لا توجد أي بيانات حقيقية من بوابة العمل أو من شيتات PDC.
 
 ## النشر على GitHub Pages (مجاني)
-1. أنشئ مستودعاً عاماً جديداً على GitHub (مثال: `qamaat.github`).
+1. أنشئ مستودعاً عاماً جديداً على GitHub (مثال: `qamaat`).
 2. ارفع `index.html` إلى المستودع.
 3. من Settings ← Pages ← اختر Branch: `main` و Folder: `/ (root)` ثم Save.
-4. سيكون الرابط: `https://<username>.github.io/qamaat.github/`
+4. سيكون الرابط: `https://<username>.github.io/qamaat/`
 
 ## حدود هذه النسخة
 - صفحة ثابتة: أي تعديل داخل المتصفح لا يُحفظ ولا يتزامن مع أي شخص آخر.
